@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cormac Murphy – Cloud Computing Portfolio</title>
+  <meta name="description" content="Portfolio of Cormac Murphy, Cloud Computing student at TU Dublin.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="80" tabindex="0">
+
+  <nav id="main-nav" class="navbar navbar-expand-lg sticky-top bg-body border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#home">CHTM</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="menu" aria-labelledby="menu-title">
+        <div class="offcanvas-header">
+          <h2 class="offcanvas-title h5" id="menu-title">Menu</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body align-items-lg-center">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          </ul>
+          <button type="button" class="btn btn-primary ms-lg-3" data-bs-toggle="modal" data-bs-target="#contactModal">Get in touch</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="bg-primary text-white">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-md-8 order-2 order-md-1">
+            <h1 class="display-4 fw-bold">Cormac Murphy</h1>
+            <p class="lead">Cloud Computing student · TU Dublin · Graduating 2027</p>
+            <p>I work on cloud and machine learning projects, and my final year project looks at using AI safely with sensitive data.</p>
+            <a href="#projects" class="btn btn-light btn-lg me-2">View projects</a>
+            <button type="button" class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">Get in touch</button>
+          </div>
+          <div class="col-md-4 order-1 order-md-2 text-center">
+            <img src="img/headshot.jpg" alt="Photo of Cormac Murphy" class="hero-photo">
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="about">
+      <div class="container">
+        <h2 class="mb-4">About me</h2>
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <p>I'm a final-year Cloud Computing student at TU Dublin, graduating in 2027.</p>
+            <p>I'm most interested in where cloud and machine learning meet. I spent six months as a Machine Learning and Pipeline Development intern at Nuritas, an AI-driven biotech company in Dublin. My final year project builds on that, looking at how health data can be used with AI while keeping it private.</p>
+            <p>After college I want to work in ML engineering or fintech, and in the long run I'd like to start my own company.</p>
+          </div>
+          <div class="col-lg-5">
+            <ul class="list-group">
+              <li class="list-group-item"><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</li>
+              <li class="list-group-item"><i class="bi bi-mortarboard me-2"></i>Cloud Computing, TU Dublin</li>
+              <li class="list-group-item"><i class="bi bi-calendar-check me-2"></i>Graduating 2027</li>
+              <li class="list-group-item"><i class="bi bi-briefcase me-2"></i>ML &amp; Pipeline Development intern, Nuritas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2 class="mb-4">Education</h2>
+        <h3 class="h5 mb-1">BSc Cloud Computing</h3>
+        <p class="text-body-secondary">Technological University Dublin · Sep 2023 – May 2027</p>
+    
+        <div class="row g-5">
+          <div class="col-lg-8">
+            <div class="accordion" id="gradesAccordion">
+    
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#year4" aria-expanded="true" aria-controls="year4">Year 4 (2026–27, in progress)</button>
+                </h4>
+                <div id="year4" class="accordion-collapse collapse show" data-bs-parent="#gradesAccordion">
+                  <div class="accordion-body">
+                    <ul class="mb-0">
+                      <li>Data Visualisation</li>
+                      <li>Deep Learning and MLOps</li>
+                      <li>Enterprise Performance Architecture</li>
+                      <li>Private Cloud Architecture</li>
+                      <li>Systems Operations</li>
+                      <li>Final Year Project</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+    
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year3" aria-expanded="false" aria-controls="year3">Year 3 (2025–26)</button>
+                </h4>
+                <div id="year3" class="accordion-collapse collapse" data-bs-parent="#gradesAccordion">
+                  <div class="accordion-body">
+                    <ul>
+                      <li>Architecture on Public Cloud · <span class="badge bg-primary-subtle text-primary-emphasis">67%</span></li>
+                      <li>Big Data Technologies · <span class="badge bg-primary-subtle text-primary-emphasis">78%</span></li>
+                      <li>Digital Transformation · <span class="badge bg-primary-subtle text-primary-emphasis">85%</span></li>
+                      <li>Advanced Routing and Switching · <span class="badge bg-primary-subtle text-primary-emphasis">68%</span></li>
+                      <li>Operating Systems · <span class="badge bg-primary-subtle text-primary-emphasis">65%</span></li>
+                    </ul>
+                    <p class="mb-0 small text-body-secondary">Semester 2: internship at Nuritas (see Experience).</p>
+                  </div>
+                </div>
+              </div>
+    
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year2" aria-expanded="false" aria-controls="year2">Year 2 (2024–25)</button>
+                </h4>
+                <div id="year2" class="accordion-collapse collapse" data-bs-parent="#gradesAccordion">
+                  <div class="accordion-body">
+                    <ul class="mb-0">
+                      <li>Advanced Database Technologies · <span class="badge bg-primary-subtle text-primary-emphasis">75%</span></li>
+                      <li>Client Side Web Development · <span class="badge bg-primary-subtle text-primary-emphasis">71%</span></li>
+                      <li>Discrete Mathematics 2 · <span class="badge bg-primary-subtle text-primary-emphasis">88%</span></li>
+                      <li>IT Scripting and Automation · <span class="badge bg-primary-subtle text-primary-emphasis">64%</span></li>
+                      <li>Network Fundamentals · <span class="badge bg-primary-subtle text-primary-emphasis">68%</span></li>
+                      <li>Software Quality Assurance and Testing · <span class="badge bg-primary-subtle text-primary-emphasis">74%</span></li>
+                      <li>Database Administration and Analysis · <span class="badge bg-primary-subtle text-primary-emphasis">73%</span></li>
+                      <li>Information Security · <span class="badge bg-primary-subtle text-primary-emphasis">62%</span></li>
+                      <li>IT Service Management · <span class="badge bg-primary-subtle text-primary-emphasis">76%</span></li>
+                      <li>Management Science · <span class="badge bg-primary-subtle text-primary-emphasis">84%</span></li>
+                      <li>Routing and Switching · <span class="badge bg-primary-subtle text-primary-emphasis">68%</span></li>
+                      <li>Project · <span class="badge bg-primary-subtle text-primary-emphasis">85%</span></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+    
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year1" aria-expanded="false" aria-controls="year1">Year 1 (2023–24)</button>
+                </h4>
+                <div id="year1" class="accordion-collapse collapse" data-bs-parent="#gradesAccordion">
+                  <div class="accordion-body">
+                    <ul class="mb-0">
+                      <li>Software Development 1 · <span class="badge bg-primary-subtle text-primary-emphasis">68%</span></li>
+                      <li>Software Development 2 · <span class="badge bg-primary-subtle text-primary-emphasis">59%</span></li>
+                      <li>Visual Design · <span class="badge bg-primary-subtle text-primary-emphasis">77%</span></li>
+                      <li>Computer Architecture · <span class="badge bg-primary-subtle text-primary-emphasis">64%</span></li>
+                      <li>Business Information Systems · <span class="badge bg-primary-subtle text-primary-emphasis">74%</span></li>
+                      <li>Mathematics · <span class="badge bg-primary-subtle text-primary-emphasis">69%</span></li>
+                      <li>Critical Skills Development · <span class="badge bg-primary-subtle text-primary-emphasis">80%</span></li>
+                      <li>Database Fundamentals · <span class="badge bg-primary-subtle text-primary-emphasis">63%</span></li>
+                      <li>Operating Systems Fundamentals · <span class="badge bg-primary-subtle text-primary-emphasis">73%</span></li>
+                      <li>Statistics · <span class="badge bg-primary-subtle text-primary-emphasis">66%</span></li>
+                      <li>Systems Analysis · <span class="badge bg-primary-subtle text-primary-emphasis">57%</span></li>
+                      <li>Social Media Communication · <span class="badge bg-primary-subtle text-primary-emphasis">86%</span></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+    
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="mb-4">Projects</h2>
+        <div class="btn-group mb-4" role="group" aria-label="Filter projects">
+          <button class="btn btn-outline-primary active" data-filter="all">All</button>
+          <button class="btn btn-outline-primary" data-filter="cloud">Cloud</button>
+          <button class="btn btn-outline-primary" data-filter="ml">ML</button>
+          <button class="btn btn-outline-primary" data-filter="dataviz">Data Vis</button>
+          <button class="btn btn-outline-primary" data-filter="web">Web &amp; Apps</button>
+        </div>
+        <div class="row g-4" id="project-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2 class="mb-4">Experience</h2>
+        <div class="timeline">
+    
+          <div class="mb-5">
+            <h3 class="h5 mb-1">Machine Learning and Pipeline Development Intern</h3>
+            <p class="text-body-secondary mb-2">Nuritas, Dublin · Jan 2026 – Aug 2026</p>
+            <p>Nuritas combines AI and genomics to discover natural bioactive peptides. I worked in the Data Science and Engineering team on three projects, from data to deployment.</p>
+            <ul>
+              <li>Built and deployed a peptide classifier as a serverless AWS SageMaker endpoint (S3, ECR). It is live in production.</li>
+              <li>Analysed around a million AI-generated peptide candidates across 15 generative models.</li>
+              <li>Built a Random Forest model on about 120,000 sequences to predict peptide synthesis difficulty.</li>
+              <li>Tracked experiments with MLflow and Docker on remote Linux/GPU servers, and presented my findings to the data science team.</li>
+            </ul>
+            <p class="mb-0">
+              <span class="badge text-bg-light">Python</span>
+              <span class="badge text-bg-light">scikit-learn</span>
+              <span class="badge text-bg-light">pandas</span>
+              <span class="badge text-bg-light">MLflow</span>
+              <span class="badge text-bg-light">Docker</span>
+              <span class="badge text-bg-light">AWS SageMaker</span>
+            </p>
+          </div>
+    
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="mb-4">Skills and achievements</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h6">Cloud</h3>
+            <span class="badge bg-primary-subtle text-primary-emphasis">AWS (S3, ECR, SageMaker)</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Azure</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Terraform</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Docker</span>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h6">Data and ML</h3>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Python</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">scikit-learn</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">TensorFlow / Keras</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">MLflow</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Tableau</span>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h6">Web and apps</h3>
+            <span class="badge bg-primary-subtle text-primary-emphasis">HTML / CSS</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Bootstrap</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">JavaScript</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">SvelteKit</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">React Native</span>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h3 class="h6">Tools</h3>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Linux</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Bash</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">Git / GitHub</span>
+            <span class="badge bg-primary-subtle text-primary-emphasis">VS Code</span>
+          </div>
+        </div>
+        <h3 class="h6 mt-5">Achievements</h3>
+        <ul class="list-group">
+          <li class="list-group-item">Peptide classifier deployed live in production on AWS during my Nuritas internship</li>
+          <li class="list-group-item">AWS Academy Graduate – Cloud Operations (Nov 2026)</li>
+          <li class="list-group-item">Cisco Introduction to IoT (Oct 2025)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="mb-4">Contact</h2>
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <p>I'm open to graduate roles in cloud, ML engineering and fintech from 2027. The quickest way to reach me is by email.</p>
+            <p><i class="bi bi-envelope me-2"></i><a href="mailto:cormacmurphy2004@gmail.com">cormacmurphy2004@gmail.com</a></p>
+            <p><i class="bi bi-linkedin me-2"></i><a href="https://linkedin.com/in/cormac-ht-murphy" target="_blank" rel="noopener">linkedin.com/in/cormac-ht-murphy</a></p>
+            <p><i class="bi bi-github me-2"></i><a href="https://github.com/cormacmurphy24" target="_blank" rel="noopener">github.com/cormacmurphy24</a></p>
+            <p><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</p>
+          </div>
+          <div class="col-lg-7">
+            <form id="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Name *</label>
+                <input type="text" id="name" class="form-control" autocomplete="name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email *</label>
+                <input type="email" id="email" class="form-control" autocomplete="email" required>
+                <div class="invalid-feedback">Please enter a valid email, e.g. name@example.com.</div>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message *</label>
+                <textarea id="message" class="form-control" rows="4" minlength="10" required></textarea>
+                <div class="invalid-feedback">Please write at least 10 characters.</div>
+              </div>
+              <button type="submit" id="send-btn" class="btn btn-primary">Send message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies">
+      <div class="container">
+        <h2 class="mb-4">Hobbies and interests</h2>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="card h-100"><div class="card-body">
+              <i class="bi bi-flag fs-3"></i>
+              <h3 class="h6 mt-2">Formula 1</h3>
+              <p class="mb-0">I follow every race, and I'm a Charles Leclerc fan. It's where my F1 dashboard project came from.</p>
+            </div></div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="card h-100"><div class="card-body">
+              <i class="bi bi-trophy fs-3"></i>
+              <h3 class="h6 mt-2">Rugby</h3>
+              <p class="mb-0">I support Leinster and Ireland, and I never miss an international.</p>
+            </div></div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="card h-100"><div class="card-body">
+              <i class="bi bi-music-note-beamed fs-3"></i>
+              <h3 class="h6 mt-2">Trad music</h3>
+              <p class="mb-0">I love Irish traditional music and live sessions in Dublin.</p>
+            </div></div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="card h-100"><div class="card-body">
+              <i class="bi bi-translate fs-3"></i>
+              <h3 class="h6 mt-2">Irish language</h3>
+              <p class="mb-0">I'm fluent in Irish and keep it up every day.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center border-top">
+    <small>© 2026 Cormac Murphy · <a href="#home">Back to top</a></small>
+  </footer>
+
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="contactModalTitle">Get in touch</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p><i class="bi bi-envelope me-2"></i><a href="mailto:cormacmurphy2004@gmail.com">cormacmurphy2004@gmail.com</a></p>
+          <p><i class="bi bi-linkedin me-2"></i><a href="https://linkedin.com/in/cormac-ht-murphy" target="_blank" rel="noopener">linkedin.com/in/cormac-ht-murphy</a></p>
+          <p class="mb-0"><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="pm-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="pm-title">Project</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <h3 class="h6">Problem</h3>
+          <p id="pm-problem"></p>
+          <h3 class="h6">What I did</h3>
+          <p id="pm-work"></p>
+          <h3 class="h6">Result</h3>
+          <p id="pm-result" class="mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="sent-toast" class="toast text-bg-success" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-body">Thanks! Your message has been sent.</div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<script src="js/script.js"></script>
+</body>
+</html>
