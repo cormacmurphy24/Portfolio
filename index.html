@@ -16,7 +16,7 @@
 
   <nav id="main-nav" class="navbar navbar-expand-lg sticky-top bg-body border-bottom">
     <div class="container">
-      <a class="navbar-brand fw-semibold" href="#home">CHTM</a>
+      <a class="navbar-brand fw-semibold" href="#home">Portfolio</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu" aria-label="Open menu">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -32,10 +32,10 @@
             <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
             <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
             <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
             <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
           </ul>
-          <button type="button" class="btn btn-primary ms-lg-3" data-bs-toggle="modal" data-bs-target="#contactModal">Get in touch</button>
+          <button type="button" class="btn btn-primary ms-lg-3" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Me</button>
         </div>
       </div>
     </div>
@@ -47,10 +47,11 @@
         <div class="row align-items-center g-5">
           <div class="col-md-8 order-2 order-md-1">
             <h1 class="display-4 fw-bold">Cormac Murphy</h1>
-            <p class="lead">Cloud Computing student · TU Dublin · Graduating 2027</p>
-            <p>I work on cloud and machine learning projects, and my final year project looks at using AI safely with sensitive data.</p>
-            <a href="#projects" class="btn btn-light btn-lg me-2">View projects</a>
-            <button type="button" class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">Get in touch</button>
+            <p class="lead fw-semibold mb-1">Final Year Cloud Computing Student at TU Dublin</p>
+            <p class="mb-1">Machine Learning &amp; Cloud · ML Intern at Nuritas 2026</p>
+            <p class="text-white text-opacity-75 mb-4">Dublin, Ireland · Open to graduate roles from 2027</p>
+            <a href="#projects" class="btn btn-light btn-lg me-2">View My Projects</a>
+            <button type="button" class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Me</button>
           </div>
           <div class="col-md-4 order-1 order-md-2 text-center">
             <img src="img/headshot.jpg" alt="Photo of Cormac Murphy" class="hero-photo">
@@ -64,16 +65,16 @@
         <h2 class="mb-4">About me</h2>
         <div class="row g-5">
           <div class="col-lg-7">
-            <p>I'm a final-year Cloud Computing student at TU Dublin, graduating in 2027.</p>
-            <p>I'm most interested in where cloud and machine learning meet. I spent six months as a Machine Learning and Pipeline Development intern at Nuritas, an AI-driven biotech company in Dublin. My final year project builds on that, looking at how health data can be used with AI while keeping it private.</p>
-            <p>After college I want to work in ML engineering or fintech, and in the long run I'd like to start my own company.</p>
+            <p>I'm interested in cloud and machine learning. I did a six-month internship at Nuritas, an AI biotech company in Dublin, where I built a model and put it live on AWS.</p>
+            <p>My final year project is similar to this. It looks at how hospitals could use AI with health data without sharing patient details.</p>
+            <p>After I graduate in 2027, I'd like to work in ML engineering or fintech and later start my own company.</p>
           </div>
           <div class="col-lg-5">
             <ul class="list-group">
-              <li class="list-group-item"><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</li>
-              <li class="list-group-item"><i class="bi bi-mortarboard me-2"></i>Cloud Computing, TU Dublin</li>
-              <li class="list-group-item"><i class="bi bi-calendar-check me-2"></i>Graduating 2027</li>
-              <li class="list-group-item"><i class="bi bi-briefcase me-2"></i>ML &amp; Pipeline Development intern, Nuritas</li>
+              <li class="list-group-item"><i class="bi bi-geo-alt me-2 text-primary"></i>Dublin, Ireland</li>
+              <li class="list-group-item"><i class="bi bi-mortarboard me-2 text-primary"></i>Cloud Computing, TU Dublin</li>
+              <li class="list-group-item"><i class="bi bi-calendar-check me-2 text-primary"></i>Graduating 2027</li>
+              <li class="list-group-item"><i class="bi bi-briefcase me-2 text-primary"></i>ML &amp; Pipeline Development intern, Nuritas</li>
             </ul>
           </div>
         </div>
@@ -176,6 +177,18 @@
     
             </div>
           </div>
+
+          <div class="col-lg-4">
+            <div class="card border-0 shadow-sm"><div class="card-body">
+              <h4 class="h6">Highlights</h4>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-2"><i class="bi bi-star me-2 text-primary"></i>Best grade: Discrete Mathematics 2 · 88%</li>
+                <li class="mb-2"><i class="bi bi-people me-2 text-primary"></i>Year 2 group project · 85%</li>
+                <li><i class="bi bi-briefcase me-2 text-primary"></i>Year 3 internship at Nuritas</li>
+              </ul>
+            </div></div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -183,7 +196,7 @@
     <section id="projects">
       <div class="container">
         <h2 class="mb-4">Projects</h2>
-        <div class="btn-group mb-4" role="group" aria-label="Filter projects">
+        <div class="btn-group flex-wrap mb-4" role="group" aria-label="Filter projects">
           <button class="btn btn-outline-primary active" data-filter="all">All</button>
           <button class="btn btn-outline-primary" data-filter="cloud">Cloud</button>
           <button class="btn btn-outline-primary" data-filter="ml">ML</button>
@@ -197,12 +210,12 @@
     <section id="experience">
       <div class="container">
         <h2 class="mb-4">Experience</h2>
+
         <div class="timeline">
-    
           <div class="mb-5">
             <h3 class="h5 mb-1">Machine Learning and Pipeline Development Intern</h3>
             <p class="text-body-secondary mb-2">Nuritas, Dublin · Jan 2026 – Aug 2026</p>
-            <p>Nuritas combines AI and genomics to discover natural bioactive peptides. I worked in the Data Science and Engineering team on three projects, from data to deployment.</p>
+            <p>Nuritas uses AI to find natural peptides. I worked in the Data Science and Engineering team on three projects.</p>
             <ul>
               <li>Built and deployed a peptide classifier as a serverless AWS SageMaker endpoint (S3, ECR). It is live in production.</li>
               <li>Analysed around a million AI-generated peptide candidates across 15 generative models.</li>
@@ -218,8 +231,29 @@
               <span class="badge text-bg-light">AWS SageMaker</span>
             </p>
           </div>
-    
         </div>
+
+        <div class="mt-4">
+          <div class="row text-center g-4">
+            <div class="col-6 col-md-3">
+              <p class="display-5 fw-bold text-primary mb-0">6</p>
+              <p class="text-body-secondary mb-0">month internship</p>
+            </div>
+            <div class="col-6 col-md-3">
+              <p class="display-5 fw-bold text-primary mb-0">3</p>
+              <p class="text-body-secondary mb-0">internship projects</p>
+            </div>
+            <div class="col-6 col-md-3">
+              <p class="display-5 fw-bold text-primary mb-0">1M</p>
+              <p class="text-body-secondary mb-0">peptides analysed</p>
+            </div>
+            <div class="col-6 col-md-3">
+              <p class="display-5 fw-bold text-primary mb-0">1</p>
+              <p class="text-body-secondary mb-0">model live on AWS</p>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -228,77 +262,54 @@
         <h2 class="mb-4">Skills and achievements</h2>
         <div class="row g-4">
           <div class="col-md-6 col-lg-3">
-            <h3 class="h6">Cloud</h3>
-            <span class="badge bg-primary-subtle text-primary-emphasis">AWS (S3, ECR, SageMaker)</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Azure</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Terraform</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Docker</span>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <h3 class="h6">Cloud</h3>
+              <span class="badge bg-primary-subtle text-primary-emphasis">AWS (S3, ECR, SageMaker)</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Azure</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Terraform</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Docker</span>
+            </div></div>
           </div>
+
           <div class="col-md-6 col-lg-3">
-            <h3 class="h6">Data and ML</h3>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Python</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">scikit-learn</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">TensorFlow / Keras</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">MLflow</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Tableau</span>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <h3 class="h6">Data and ML</h3>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Python</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">scikit-learn</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">TensorFlow / Keras</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">MLflow</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Tableau</span>
+            </div></div>
           </div>
+
           <div class="col-md-6 col-lg-3">
-            <h3 class="h6">Web and apps</h3>
-            <span class="badge bg-primary-subtle text-primary-emphasis">HTML / CSS</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Bootstrap</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">JavaScript</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">SvelteKit</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">React Native</span>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <h3 class="h6">Web and apps</h3>
+              <span class="badge bg-primary-subtle text-primary-emphasis">HTML / CSS</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Bootstrap</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">JavaScript</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">SvelteKit</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">React Native</span>
+            </div></div>
           </div>
+
           <div class="col-md-6 col-lg-3">
-            <h3 class="h6">Tools</h3>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Linux</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Bash</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">Git / GitHub</span>
-            <span class="badge bg-primary-subtle text-primary-emphasis">VS Code</span>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <h3 class="h6">Tools</h3>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Linux</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Bash</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">Git / GitHub</span>
+              <span class="badge bg-primary-subtle text-primary-emphasis">VS Code</span>
+            </div></div>
           </div>
         </div>
+
         <h3 class="h6 mt-5">Achievements</h3>
         <ul class="list-group">
-          <li class="list-group-item">Peptide classifier deployed live in production on AWS during my Nuritas internship</li>
-          <li class="list-group-item">AWS Academy Graduate – Cloud Operations (Nov 2026)</li>
-          <li class="list-group-item">Cisco Introduction to IoT (Oct 2025)</li>
+          <li class="list-group-item"><i class="bi bi-award me-2 text-primary"></i>Peptide classifier deployed live in production on AWS during my Nuritas internship</li>
+          <li class="list-group-item"><i class="bi bi-award me-2 text-primary"></i>AWS Academy Graduate – Cloud Operations (Nov 2026)</li>
+          <li class="list-group-item"><i class="bi bi-award me-2 text-primary"></i>Cisco Introduction to IoT (Oct 2025)</li>
         </ul>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="container">
-        <h2 class="mb-4">Contact</h2>
-        <div class="row g-5">
-          <div class="col-lg-5">
-            <p>I'm open to graduate roles in cloud, ML engineering and fintech from 2027. The quickest way to reach me is by email.</p>
-            <p><i class="bi bi-envelope me-2"></i><a href="mailto:cormacmurphy2004@gmail.com">cormacmurphy2004@gmail.com</a></p>
-            <p><i class="bi bi-linkedin me-2"></i><a href="https://linkedin.com/in/cormac-ht-murphy" target="_blank" rel="noopener">linkedin.com/in/cormac-ht-murphy</a></p>
-            <p><i class="bi bi-github me-2"></i><a href="https://github.com/cormacmurphy24" target="_blank" rel="noopener">github.com/cormacmurphy24</a></p>
-            <p><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</p>
-          </div>
-          <div class="col-lg-7">
-            <form id="contact-form" novalidate>
-              <div class="mb-3">
-                <label for="name" class="form-label">Name *</label>
-                <input type="text" id="name" class="form-control" autocomplete="name" required>
-                <div class="invalid-feedback">Please enter your name.</div>
-              </div>
-              <div class="mb-3">
-                <label for="email" class="form-label">Email *</label>
-                <input type="email" id="email" class="form-control" autocomplete="email" required>
-                <div class="invalid-feedback">Please enter a valid email, e.g. name@example.com.</div>
-              </div>
-              <div class="mb-3">
-                <label for="message" class="form-label">Message *</label>
-                <textarea id="message" class="form-control" rows="4" minlength="10" required></textarea>
-                <div class="invalid-feedback">Please write at least 10 characters.</div>
-              </div>
-              <button type="submit" id="send-btn" class="btn btn-primary">Send message</button>
-            </form>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -307,29 +318,29 @@
         <h2 class="mb-4">Hobbies and interests</h2>
         <div class="row g-4">
           <div class="col-sm-6 col-lg-3">
-            <div class="card h-100"><div class="card-body">
-              <i class="bi bi-flag fs-3"></i>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <i class="bi bi-flag fs-3 text-primary"></i>
               <h3 class="h6 mt-2">Formula 1</h3>
-              <p class="mb-0">I follow every race, and I'm a Charles Leclerc fan. It's where my F1 dashboard project came from.</p>
+              <p class="mb-0">I enjoy watching and attending races. I'm a Charles Leclerc fan. It's where my F1 dashboard project came from.</p>
             </div></div>
           </div>
           <div class="col-sm-6 col-lg-3">
-            <div class="card h-100"><div class="card-body">
-              <i class="bi bi-trophy fs-3"></i>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <i class="bi bi-trophy fs-3 text-primary"></i>
               <h3 class="h6 mt-2">Rugby</h3>
-              <p class="mb-0">I support Leinster and Ireland, and I never miss an international.</p>
+              <p class="mb-0">I support Leinster and Ireland. I never miss an international game.</p>
             </div></div>
           </div>
           <div class="col-sm-6 col-lg-3">
-            <div class="card h-100"><div class="card-body">
-              <i class="bi bi-music-note-beamed fs-3"></i>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <i class="bi bi-music-note-beamed fs-3 text-primary"></i>
               <h3 class="h6 mt-2">Trad music</h3>
               <p class="mb-0">I love Irish traditional music and live sessions in Dublin.</p>
             </div></div>
           </div>
           <div class="col-sm-6 col-lg-3">
-            <div class="card h-100"><div class="card-body">
-              <i class="bi bi-translate fs-3"></i>
+            <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+              <i class="bi bi-translate fs-3 text-primary"></i>
               <h3 class="h6 mt-2">Irish language</h3>
               <p class="mb-0">I'm fluent in Irish and keep it up every day.</p>
             </div></div>
@@ -337,10 +348,48 @@
         </div>
       </div>
     </section>
+
+    <section id="contact" class="bg-primary text-white">
+      <div class="container">
+        <h2 class="mb-4">Contact</h2>
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <p>I'm looking for graduate jobs in cloud, ML or fintech from 2027. The best way to reach me is by email.</p>
+            <p><i class="bi bi-envelope me-2 text-white"></i><a href="mailto:cormacmurphy2004@gmail.com" class="link-light">cormacmurphy2004@gmail.com</a></p>
+            <p><i class="bi bi-linkedin me-2 text-white"></i><a href="https://linkedin.com/in/cormac-ht-murphy" target="_blank" rel="noopener" class="link-light">linkedin.com/in/cormac-ht-murphy</a></p>
+            <p><i class="bi bi-github me-2 text-white"></i><a href="https://github.com/cormacmurphy24" target="_blank" rel="noopener" class="link-light">github.com/cormacmurphy24</a></p>
+            <p><i class="bi bi-geo-alt me-2 text-white"></i>Dublin, Ireland</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="card border-0 shadow text-body"><div class="card-body p-4">
+              <form id="contact-form" novalidate>
+                <p class="small text-body-secondary">* Required fields</p>
+                <div class="mb-3">
+                  <label for="name" class="form-label">Name *</label>
+                  <input type="text" id="name" class="form-control" autocomplete="name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email *</label>
+                  <input type="email" id="email" class="form-control" autocomplete="email" required>
+                  <div class="invalid-feedback">Please enter a valid email, e.g. name@example.com.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">Message *</label>
+                  <textarea id="message" class="form-control" rows="4" minlength="10" required></textarea>
+                  <div class="invalid-feedback">Please write at least 10 characters.</div>
+                </div>
+                <button type="submit" id="send-btn" class="btn btn-primary">Send message</button>
+              </form>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="py-4 text-center border-top">
-    <small>© 2026 Cormac Murphy · <a href="#home">Back to top</a></small>
+  <footer class="py-4 text-center bg-dark text-white">
+    <small>© 2026 Cormac Murphy · <a href="#home" class="link-light">Back to top</a></small>
   </footer>
 
   <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
@@ -351,9 +400,10 @@
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body">
-          <p><i class="bi bi-envelope me-2"></i><a href="mailto:cormacmurphy2004@gmail.com">cormacmurphy2004@gmail.com</a></p>
-          <p><i class="bi bi-linkedin me-2"></i><a href="https://linkedin.com/in/cormac-ht-murphy" target="_blank" rel="noopener">linkedin.com/in/cormac-ht-murphy</a></p>
-          <p class="mb-0"><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</p>
+          <p><i class="bi bi-envelope me-2 text-primary"></i><a href="mailto:cormacmurphy2004@gmail.com">cormacmurphy2004@gmail.com</a></p>
+          <p><i class="bi bi-linkedin me-2 text-primary"></i><a href="https://linkedin.com/in/cormac-ht-murphy" target="_blank" rel="noopener">linkedin.com/in/cormac-ht-murphy</a></p>
+          <p><i class="bi bi-github me-2 text-primary"></i><a href="https://github.com/cormacmurphy24" target="_blank" rel="noopener">github.com/cormacmurphy24</a></p>
+          <p class="mb-0"><i class="bi bi-geo-alt me-2 text-primary"></i>Dublin, Ireland</p>
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>

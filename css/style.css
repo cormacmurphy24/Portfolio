@@ -1,10 +1,21 @@
-/* Space between sections, and room for the sticky navbar when jumping to one */
+/* Short blue line under each section heading */
+section h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin-top: 8px;
+  background: var(--bs-primary);
+  border-radius: 2px;
+}
+
+/* Space between sections */
 section {
   padding: 5rem 0;
   scroll-margin-top: 70px;
 }
 
-/* Alternate background to separate sections (figure/ground) */
+/*  */
 section:nth-of-type(even) {
   background-color: var(--bs-tertiary-bg);
 }
@@ -15,9 +26,10 @@ section:nth-of-type(even) {
   height: 220px;
   object-fit: cover;
   border-radius: 50%;
+  border: 5px solid white;
 }
 
-/* Project cards lift slightly on hover */
+/* Project cards lift on hover */
 .project-card {
   transition: transform 0.2s, box-shadow 0.2s;
 }
@@ -26,8 +38,28 @@ section:nth-of-type(even) {
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
 }
 
-/* Experience timeline: one vertical line linking the entries (continuity) */
+/* Experience timeline: one vertical line linking the entries */
 .timeline {
   border-left: 2px solid var(--bs-primary);
   padding-left: 1.5rem;
+}
+
+/* Blue dot on the timeline for each job */
+.timeline > div {
+  position: relative;
+}
+.timeline > div::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 7px);
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bs-primary);
+}
+
+/* White heading line on the blue Contact band */
+#contact h2::after {
+  background: white;
 }

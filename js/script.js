@@ -1,6 +1,4 @@
-// ---------- FEATURE 1: PROJECT CARDS WITH FILTERS ----------
-
-// Every project shown in the Projects section
+// Every project 
 const projects = [
     {
       title: "Private AI for Health Data",
@@ -76,7 +74,7 @@ const projects = [
   
   const grid = document.getElementById("project-grid");
   
-  // Builds a card for each project in the chosen category
+  // Builds each card for each project
   function showProjects(category) {
     let list = projects;
     if (category !== "all") {
@@ -98,7 +96,7 @@ const projects = [
   
       cards += `
         <div class="col-md-6 col-lg-4">
-          <div class="card h-100 project-card">
+          <div class="card h-100 border-0 shadow-sm project-card">
             <div class="card-body">
               <h3 class="h5 card-title">${p.title}</h3>
               <p class="small text-body-secondary mb-2">${p.year}</p>
@@ -114,7 +112,7 @@ const projects = [
     grid.innerHTML = cards;
   }
   
-  // Filter buttons: highlight the clicked one and show its projects
+  // Filter buttons
   document.querySelectorAll("[data-filter]").forEach(button => {
     button.addEventListener("click", () => {
       document.querySelectorAll("[data-filter]").forEach(b => b.classList.remove("active"));
@@ -132,11 +130,11 @@ const projects = [
     document.getElementById("pm-result").textContent = p.result;
   });
   
-  // Shows every project when the page first loads
+  // Shows every project 
   showProjects("all");
   
   
-  // ---------- FEATURE 2: CONTACT FORM WITH FEEDBACK ----------
+ 
   
   const form = document.getElementById("contact-form");
   const sendBtn = document.getElementById("send-btn");
@@ -149,7 +147,7 @@ const projects = [
     });
   });
   
-  // Removes the error as soon as the field becomes valid while typing
+  // Removes the error 
   form.querySelectorAll("input, textarea").forEach(field => {
     field.addEventListener("input", () => {
       if (field.checkValidity()) {
@@ -160,19 +158,19 @@ const projects = [
   });
   
   form.addEventListener("submit", event => {
-    event.preventDefault(); // stops the page from reloading
+    event.preventDefault(); 
   
-    // If anything is missing, show every error at once and keep what was typed
+    // show every error at once and keep what was typed
     if (!form.checkValidity()) {
       form.classList.add("was-validated");
       return;
     }
   
-    // Loading state: button disabled with a spinner so it can't be clicked twice
+    // button disabled with a spinner so it can't be clicked twice
     sendBtn.disabled = true;
     sendBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Sending…';
   
-    // After a short pause: show the success message and reset the form
+    // shows the success message and reset the form
     setTimeout(() => {
       bootstrap.Toast.getOrCreateInstance(document.getElementById("sent-toast")).show();
       form.reset();
